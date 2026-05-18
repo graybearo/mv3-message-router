@@ -1,0 +1,63 @@
+{
+	"name": "mv3-message-router",
+	"version": "0.0.0",
+	"description": "Chrome extension message router — type-safe wrapper over chrome.runtime.sendMessage for Manifest V3 (MV3) service workers, popups, and content scripts. End-to-end typed payloads, zero dependencies.",
+	"keywords": [
+		"chrome-extension",
+		"browser-extension",
+		"chrome-runtime-sendmessage",
+		"message-passing",
+		"message-router",
+		"typed-messaging",
+		"service-worker",
+		"content-script",
+		"mv3",
+		"manifest-v3",
+		"web-extension",
+		"webextension",
+		"firefox-extension",
+		"edge-extension",
+		"typescript"
+	],
+	"author": "graybear",
+	"license": "MIT",
+	"homepage": "https://github.com/graybearo/mv3-message-router#readme",
+	"bugs": "https://github.com/graybearo/mv3-message-router/issues",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/graybearo/mv3-message-router.git"
+	},
+	"main": "./dist/index.cjs",
+	"module": "./dist/index.mjs",
+	"types": "./dist/index.d.ts",
+	"exports": {
+		".": {
+			"types": "./dist/index.d.ts",
+			"import": "./dist/index.mjs",
+			"require": "./dist/index.cjs"
+		}
+	},
+	"files": ["dist", "README.md", "LICENSE"],
+	"publishConfig": {
+		"access": "public"
+	},
+	"scripts": {
+		"build": "tsup",
+		"typecheck": "tsc --noEmit",
+		"test": "vitest run",
+		"release": "semantic-release"
+	},
+	"devDependencies": {
+		"@semantic-release/commit-analyzer": "^13.0.0",
+		"@semantic-release/github": "^11.0.0",
+		"@semantic-release/npm": "^12.0.1",
+		"@semantic-release/release-notes-generator": "^14.0.0",
+		"@types/chrome": "^0.0.280",
+		"@types/node": "^22.9.0",
+		"conventional-changelog-conventionalcommits": "^8.0.0",
+		"semantic-release": "^24.2.0",
+		"tsup": "^8.3.0",
+		"typescript": "^5.6.0",
+		"vitest": "^2.1.0"
+	}
+}

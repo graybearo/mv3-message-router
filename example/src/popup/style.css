@@ -1,0 +1,66 @@
+:root {
+	color-scheme: light dark;
+	font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+body {
+	margin: 0;
+	width: 320px;
+	padding: 16px;
+}
+
+h1 {
+	margin: 0 0 4px;
+	font-size: 16px;
+}
+
+.lead {
+	margin: 0 0 16px;
+	color: color-mix(in srgb, currentColor 60%, transparent);
+	font-size: 12px;
+}
+
+#count {
+	display: block;
+	margin: 12px 0;
+	font-size: 48px;
+	font-weight: 600;
+	text-align: center;
+	font-family: ui-monospace, "SF Mono", Menlo, monospace;
+}
+
+.row {
+	display: flex;
+	gap: 8px;
+	justify-content: center;
+}
+
+button {
+	font: inherit;
+	padding: 6px 12px;
+	border: 1px solid color-mix(in srgb, currentColor 25%, transparent);
+	background: color-mix(in srgb, currentColor 5%, transparent);
+	border-radius: 4px;
+	cursor: pointer;
+}
+
+button:hover {
+	background: color-mix(in srgb, currentColor 12%, transparent);
+}
+
+code {
+	font-family: ui-monospace, "SF Mono", Menlo, monospace;
+	font-size: 11px;
+	padding: 0 4px;
+	background: color-mix(in srgb, currentColor 10%, transparent);
+	border-radius: 3px;
+}
+
+.hint {
+	margin-top: 16px;
+	padding-top: 12px;
+	border-top: 1px solid color-mix(in srgb, currentColor 15%, transparent);
+	font-size: 11px;
+	line-height: 1.4;
+	color: color-mix(in srgb, currentColor 70%, transparent);
+}

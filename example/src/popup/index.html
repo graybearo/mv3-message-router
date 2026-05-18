@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>mv3-message-router demo</title>
+		<link rel="stylesheet" href="./style.css" />
+	</head>
+	<body>
+		<main>
+			<h1>mv3-message-router</h1>
+			<p class="lead">Typed messages between popup, content script, and service worker.</p>
+
+			<output id="count">0</output>
+
+			<div class="row">
+				<button id="inc">+1</button>
+				<button id="inc-5">+5</button>
+				<button id="reset">Reset</button>
+			</div>
+
+			<p class="hint">
+				Also try the <strong>+1 from page</strong> button injected into any
+				<code>https://</code> page — it sends a typed <code>INCREMENT</code>
+				message to the same service worker.
+			</p>
+		</main>
+		<script type="module" src="./main.ts"></script>
+	</body>
+</html>
